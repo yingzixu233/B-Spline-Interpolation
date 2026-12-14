@@ -1,0 +1,9 @@
+build/
+build-*/
+__pycache__/
+*.pyc
+.vs/
+.vscode/
+.idea/
+out/
+CMakeSettings.json

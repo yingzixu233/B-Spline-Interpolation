@@ -5,6 +5,7 @@
 #include <fstream>
 #include <cmath>
 #include <exception>
+#include <stdexcept>
 
 namespace cie
 {
@@ -20,7 +21,7 @@ namespace splinekernel
         // Throw exception if number of x-values is not equal number of y-values
         if (interpolationPoints[0].size() != interpolationPoints[1].size())
         {
-            throw interpolationPoints;
+            throw std::invalid_argument("x and y coordinates of the interpolation points must have the same length.");
         }
 
         std::vector<double> t = centripetalParameterPositions(interpolationPoints);
